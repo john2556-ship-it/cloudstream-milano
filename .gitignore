@@ -1,0 +1,38 @@
+# Secrets / signing
+.env*
+!.env.example
+*.jks
+*.keystore
+
+# Gradle / Kotlin / Android build output
+.gradle/
+.kotlin/
+build/
+local.properties
+*.cs3
+*.apk
+*.aab
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Temporary / backup files
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Personal Claude Code settings
+.claude/settings.local.json
+CLAUDE.local.md
